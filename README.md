@@ -74,9 +74,9 @@ Full traceability across multiple warehouses. SQL Server indexes, views, schedul
 ### Stats
 
 <div align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=devsergioherrera&show_icons=true&hide_border=true&title_color=1F7A5A&icon_color=1F7A5A&hide=stars&theme=transparent" />
+  <img height="155" src="https://github-readme-stats-fast.vercel.app/api?username=devsergioherrera&show_icons=true&hide_border=true&theme=vue&hide=stars" />
   &nbsp;
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devsergioherrera&layout=compact&hide_border=true&title_color=1F7A5A&theme=transparent&langs_count=6" />
+  <img height="155" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=devsergioherrera&layout=compact&hide_border=true&theme=vue&langs_count=6" />
 </div>
 
 ---
