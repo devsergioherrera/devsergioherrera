@@ -1,4 +1,6 @@
 <div align="center">
+  <img src="./logo.svg" width="72" height="72" alt="Logo" />
+  <br/>
   <img src="https://readme-typing-svg.demolab.com?font=Ubuntu+Mono&size=13&duration=0&pause=0&color=1F7A5A&center=true&vCenter=true&repeat=false&width=320&lines=FULL-STACK+DEVELOPER+%C2%B7+AI+ENGINEERING" alt="" />
   <h1>Sergio Andrés Herrera Vallejo</h1>
   <p>
@@ -71,9 +73,9 @@ Full traceability across multiple warehouses. SQL Server indexes, views, schedul
 ### Stats
 
 <div align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=SAHV-24&show_icons=true&hide_border=true&title_color=1F7A5A&icon_color=1F7A5A&text_color=1A2420&bg_color=F6F4EF&hide=stars" />
+  <img height="155" src="https://github-readme-stats.vercel.app/api?username=devsergioherrera&show_icons=true&hide_border=true&title_color=1F7A5A&icon_color=1F7A5A&hide=stars&theme=transparent" />
   &nbsp;
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SAHV-24&layout=compact&hide_border=true&title_color=1F7A5A&text_color=1A2420&bg_color=F6F4EF&langs_count=6" />
+  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devsergioherrera&layout=compact&hide_border=true&title_color=1F7A5A&theme=transparent&langs_count=6" />
 </div>
 
 ---
