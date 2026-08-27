@@ -20,14 +20,6 @@ Building systems that think — enterprise backends, IAM infrastructure, MCP age
 
 ---
 
-### Currently building
-
-- **MCP Platform** — AI agents with structured, permission-aware access to internal SQL + docs `Python · FastAPI · Docker`
-- **Corporate Intranet** — HR, quality & traceability platform; Python automator cut doc generation time by 83% `Angular · .NET 10 · MySQL`
-- **VoxPen** — TinyML smart marker that recognizes handwritten letters via IMU inference, sends results to a gamified mobile app `Edge Impulse · Arduino Nano 33 BLE Sense`
-
----
-
 ### What I work with
 
 `C# .NET 10` &nbsp;`Angular` &nbsp;`Python` &nbsp;`Spring Boot` &nbsp;`Next.js` &nbsp;`TypeScript`
